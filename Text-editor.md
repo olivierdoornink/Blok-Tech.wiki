@@ -12,5 +12,5 @@ Zoals je kunt zien zijn ze erg vergelijkbaar en kan ik met alleen deze info niet
 
 [Bron](https://www.softwaretestinghelp.com/visual-studio-code-vs-atom/#:~:text=Visual%20Studio%20Code%20has%20a%20greater%20number%20of%20built%2Din,easy%20to%20add%20and%20configure.)
 
-## Conlusie
+## Conclusie
 Ik heb Visual Studio Code gekozen. Beide text editors zijn uitstekend, maar omdat ik al langer gebruik maak van Visual Studio Code en hier ook een aantal extensions heb toegevoegd heb ik geen rede om te wisselen van text editor.
